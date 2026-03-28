@@ -1,0 +1,6 @@
+__pycache__/
+build/
+reports/
+*.pyc
+*.pyo
+dist/
