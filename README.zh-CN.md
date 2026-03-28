@@ -100,10 +100,6 @@ flowchart TD
 
 双击后会自动申请管理员权限。
 
-如果你后续还要自己重新打包项目，也可以直接运行：
-
-- `scripts/Build-UsbNoDriveTroubleshooter.ps1`
-
 ## 怎么用
 
 1. 打开 `UsbNoDriveTroubleshooter.exe`

@@ -100,10 +100,6 @@ What it provides:
 
 The executable requests administrator rights automatically.
 
-If you want to rebuild it later, you can also run:
-
-- `scripts/Build-UsbNoDriveTroubleshooter.ps1`
-
 ## How To Use
 
 1. Open `UsbNoDriveTroubleshooter.exe`
